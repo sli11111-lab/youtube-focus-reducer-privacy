@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>YouTube Focus Reducer - Gizlilik Politikası</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #0f1115;
+        --panel: #171a21;
+        --panel-border: rgba(255, 255, 255, 0.12);
+        --text: #f5f7fb;
+        --muted: #c3cad7;
+        --accent: #ff7a59;
+        --accent-soft: rgba(255, 122, 89, 0.16);
+      }
+
+      @media (prefers-color-scheme: light) {
+        :root {
+          --bg: #f5f7fb;
+          --panel: #ffffff;
+          --panel-border: rgba(15, 23, 42, 0.08);
+          --text: #18202c;
+          --muted: #516072;
+          --accent: #d94e2f;
+          --accent-soft: rgba(217, 78, 47, 0.1);
+        }
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background:
+          radial-gradient(circle at top, var(--accent-soft), transparent 26%),
+          var(--bg);
+        color: var(--text);
+        font: 16px/1.65 "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      }
+
+      main {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 40px 20px 56px;
+      }
+
+      .hero {
+        margin-bottom: 24px;
+      }
+
+      h1 {
+        margin: 0 0 8px;
+        font-size: clamp(2rem, 4vw, 3rem);
+        line-height: 1.1;
+      }
+
+      .updated {
+        margin: 0;
+        color: var(--muted);
+      }
+
+      section {
+        margin-top: 18px;
+        padding: 22px 24px;
+        border: 1px solid var(--panel-border);
+        border-radius: 18px;
+        background: var(--panel);
+      }
+
+      h2 {
+        margin: 0 0 12px;
+        font-size: 1.15rem;
+        line-height: 1.3;
+      }
+
+      p,
+      li {
+        margin: 0 0 12px;
+      }
+
+      p:last-child,
+      li:last-child,
+      ul:last-child {
+        margin-bottom: 0;
+      }
+
+      ul {
+        margin: 0 0 12px;
+        padding-left: 20px;
+      }
+
+      .note {
+        padding: 12px 14px;
+        border-radius: 12px;
+        background: var(--accent-soft);
+      }
+
+      code {
+        font-family: Consolas, "Courier New", monospace;
+        font-size: 0.95em;
+      }
+
+      a {
+        color: var(--accent);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header class="hero">
+        <h1>YouTube Focus Reducer Gizlilik Politikası</h1>
+        <p class="updated">Son güncelleme: 29 Mart 2026</p>
+      </header>
+
+      <section>
+        <h2>1. Baslik</h2>
+        <p>
+          Bu gizlilik politikası, <strong>YouTube Focus Reducer</strong> adlı
+          Chrome uzantısının veri işleme uygulamalarını açıklar.
+        </p>
+      </section>
+
+      <section>
+        <h2>2. Son guncelleme tarihi</h2>
+        <p>Bu politika en son 29 Mart 2026 tarihinde güncellenmiştir.</p>
+      </section>
+
+      <section>
+        <h2>3. Uzanti ne yapar</h2>
+        <p>
+          YouTube Focus Reducer, YouTube üzerindeki dikkat dağıtıcı alanları
+          kullanıcının tercihine göre gizlemek veya uyarı katmanına
+          dönüştürmek için tasarlanmıştır.
+        </p>
+        <p>
+          Uzantı; ana sayfa akışı, abonelikler akışı, arama sonuçları, sağ
+          öneriler paneli ve Shorts alanları gibi görünür YouTube yüzeylerini
+          istemci tarafında düzenler. Ayrıca, arama kutusuna erişimi
+          zorlaştıran adımlı bir uyarı akışı sunabilir.
+        </p>
+        <p>
+          Uzantı otomatik tıklama, otomatik kaydırma, otomatik video oynatma
+          kontrolü veya hesap davranışı taklidi yapmaz.
+        </p>
+      </section>
+
+      <section>
+        <h2>4. Hangi veriler islenir</h2>
+        <p>
+          Uzantı, işlevini yerine getirmek için YouTube sayfalarında sınırlı
+          verileri yerel olarak veya Chrome uzantı depolaması içinde işler.
+        </p>
+        <ul>
+          <li>
+            <strong>Sınırlı URL ve yol bilgisi:</strong> Hangi YouTube
+            sayfasında olunduğunu anlamak için sayfa yolu gibi bilgiler
+            kullanılır.
+          </li>
+          <li>
+            <strong>Web sitesi içeriği:</strong> YouTube sayfasındaki belirli
+            DOM öğeleri, akış alanları, arama sonuçları, Shorts bölümleri ve
+            sağ öneriler paneli gibi yüzeyleri bulmak ve görsel kuralları
+            uygulamak için okunur.
+          </li>
+          <li>
+            <strong>Sınırlı kullanıcı etkileşimleri:</strong> Arama kutusuna
+            tıklama, odaklanma ve belirli klavye etkileşimleri gibi sınırlı
+            olaylar, arama uyarı akışını göstermek ve yönetmek için işlenir.
+          </li>
+          <li>
+            <strong>Ayar verileri:</strong> Kullanıcı tercihleri, seçilen
+            göster/gizle modları, özel uyarı metinleri ve arama uyarı
+            mesajları Chrome uzantı depolamasında saklanır.
+          </li>
+        </ul>
+        <p class="note">
+          Uzantı, YouTube arama sorgusunu geliştiriciye göndermek veya ayrı bir
+          veri tabanında saklamak için tasarlanmamıştır. Arama kutusuyla ilgili
+          işleme, arama kapısı akışını uygulamakla sınırlıdır.
+        </p>
+      </section>
+
+      <section>
+        <h2>5. Veriler nasil kullanilir</h2>
+        <p>İşlenen veriler yalnızca uzantının kullanıcıya görünen işlevleri için kullanılır.</p>
+        <ul>
+          <li>YouTube yüzeylerini tanımlamak ve doğru kuralı uygulamak</li>
+          <li>Akış, öneriler ve Shorts alanlarını gizlemek veya uyarıya dönüştürmek</li>
+          <li>Arama kutusu için adımlı uyarı akışını göstermek</li>
+          <li>Kullanıcı ayarlarını kaydetmek ve daha sonra geri yüklemek</li>
+        </ul>
+        <p>
+          Veriler reklam hedefleme, profil oluşturma, veri brokerliği, kredi
+          değerlendirmesi veya uzantının açıklanan tek amacı dışındaki başka
+          amaçlar için kullanılmaz.
+        </p>
+      </section>
+
+      <section>
+        <h2>6. Veri paylasimi yapilmadigi</h2>
+        <p>
+          Uzantı, işlediği verileri geliştiriciye, reklam ağlarına, analiz
+          sağlayıcılarına veya diğer üçüncü taraflara göndermez, satmaz veya
+          paylaşmaz.
+        </p>
+        <p>
+          Uzantı içinde telemetri, analytics, reklam SDK'sı veya benzeri bir
+          veri aktarım mekanizması bulunmaz.
+        </p>
+      </section>
+
+      <section>
+        <h2>7. Yerel depolama</h2>
+        <p>
+          Uzantı ayarları Chrome'un uzantı depolama API'si ile saklanır.
+          Mevcut surumde bu amacla <code>chrome.storage.sync</code> kullanilir.
+        </p>
+        <p>
+          Bu nedenle, kullanıcı Chrome senkronizasyonunu etkinleştirmişse,
+          uzantı ayarları aynı Google hesabı ile oturum açılan uyumlu Chrome
+          kurulumları arasında senkronize olabilir. Bu depolama, uzantının kendi
+          sunucularına veri gönderdiği anlamına gelmez.
+        </p>
+        <p>
+          Ayar alanlarına kullanıcı tarafından serbest metin girilebildiği için,
+          bu alanlara gereksiz kişisel veri yazılmaması önerilir.
+        </p>
+      </section>
+
+      <section>
+        <h2>8. Uzak kod / harici servis durumu</h2>
+        <p>
+          Uzantı, uzaktan barındırılan JavaScript veya başka çalışan mantık
+          yüklemez. Harici CDN, analytics servisi, remote config, telemetry,
+          <code>eval</code>, <code>new Function</code>, <code>fetch</code> veya
+          <code>XMLHttpRequest</code> yoluyla uzantı mantığı indirilip
+          çalıştırılmaz.
+        </p>
+        <p>
+          Uzantının tüm işlev mantığı uzantı paketi içindeki yerel dosyalardan
+          çalışır.
+        </p>
+      </section>
+
+      <section>
+        <h2>9. Kullanicinin veriyi nasil temizleyebilecegi</h2>
+        <p>Kullanıcı uzantı ayarlarını aşağıdaki yollarla temizleyebilir:</p>
+        <ul>
+          <li>Uzantının ayarlar sayfasındaki varsayılanlara dönme seçeneği ile</li>
+          <li>Chrome uzantı ayarlarından uzantıyı kaldırarak</li>
+          <li>Chrome'un uzantı verilerini temizleme araçlarını kullanarak</li>
+        </ul>
+        <p>
+          Uzantı kaldırıldığında, uzantıya ait yerel depolama ve uzantı
+          ayarları Chrome tarafında kaldırılabilir. Chrome senkronizasyonu
+          nedeniyle eşitleme gecikmeleri platform davranışına bağlı olabilir.
+        </p>
+      </section>
+
+      <section>
+        <h2>10. Iletisim</h2>
+        <p>
+          Bu politika veya uzantı ile ilgili iletişim için yayımlamadan önce
+          geçerli destek iletişim bilginizi bu bölüme ekleyin.
+        </p>
+        <p><strong>E-posta:</strong> [buraya-destek-adresi-ekleyin]</p>
+      </section>
+
+      <section>
+        <h2>Ek not</h2>
+        <p>
+          Uzantının kullanıcı verilerini kullanımı, açıklanan tek amaç ile
+          sınırlıdır ve Chrome Web Store User Data Policy kapsamındaki Limited
+          Use gerekliliklerine uygun olacak şekilde tasarlanmıştır.
+        </p>
+      </section>
+    </main>
+  </body>
+</html>
